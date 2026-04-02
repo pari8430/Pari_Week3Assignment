@@ -1,0 +1,533 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\repositories\\postrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\repositories\\postrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\repositories\\ipost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\repositories\\ipost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\eventcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\eventcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\views\\transaction\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\views\\transaction\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\views\\transaction\\createcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\views\\transaction\\createcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\views\\home\\displayemp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\views\\home\\displayemp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\migrations\\20260319052718_4 tables created.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\migrations\\20260319052718_4 tables created.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\userdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\userdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\author1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\author1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\course1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\course1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\migrations\\eventcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\migrations\\eventcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\migrations\\20260319043332_dbsetcreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\migrations\\20260319043332_dbsetcreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\migrations\\20260319084514_tables added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\migrations\\20260319084514_tables added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 54\\codefirstefinasp.netcoredemo\\codefirstefinasp.netcoredemo\\migrations\\20260320061354_postadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D36F6E1C-2486-0708-3DF9-7B5E0A2D10EB}|CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj|solutionrelative:codefirstefinasp.netcoredemo\\migrations\\20260320061354_postadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Controllers\\PostController.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Controllers\\PostController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T06:38:38.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPost.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Repositories\\IPost.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Repositories\\IPost.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Repositories\\IPost.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Repositories\\IPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T06:19:00.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Controllers\\TransactionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:55:11.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Program.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Program.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Program.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:21:30.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Repositories\\PostRepository.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Repositories\\PostRepository.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Repositories\\PostRepository.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Repositories\\PostRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T06:21:39.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CodeFirstEFinAsp.netcoredemo.csproj",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-20T06:18:26.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260320061354_postadded.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\20260320061354_postadded.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Migrations\\20260320061354_postadded.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\20260320061354_postadded.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Migrations\\20260320061354_postadded.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T06:13:54.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Post.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Post.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvwgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T06:08:20.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventContext.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\EventContext.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\EventContext.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\EventContext.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\EventContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:23:39.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Transaction\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Views\\Transaction\\CreateProduct.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Transaction\\CreateProduct.cshtml",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Views\\Transaction\\CreateProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T09:50:32.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateCustomer.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Transaction\\CreateCustomer.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Views\\Transaction\\CreateCustomer.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Transaction\\CreateCustomer.cshtml",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Views\\Transaction\\CreateCustomer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T09:03:07.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260319084514_tables added.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319084514_tables added.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319084514_tables added.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319084514_tables added.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319084514_tables added.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:45:14.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Product.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:34:52.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Customer.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:31:47.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Delete.cshtml",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Delete.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAACoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T06:51:34.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvy8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T06:43:50.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "displayemp.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\displayemp.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\displayemp.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\displayemp.cshtml",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\displayemp.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T06:03:44.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwEkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:58:54.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T06:30:37.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T06:14:26.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260319052718_4 tables created.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319052718_4 tables created.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319052718_4 tables created.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319052718_4 tables created.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319052718_4 tables created.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:27:18.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserDetail.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\UserDetail.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\UserDetail.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\UserDetail.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\UserDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:48:12.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Author1.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Author1.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Author1.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Author1.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Author1.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:47:09.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Employee.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:48:01.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Course1.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Course1.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Course1.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Course1.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Course1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:47:23.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EventContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\EventContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Migrations\\EventContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\EventContextModelSnapshot.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Migrations\\EventContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:45:32.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260319043332_dbsetcreated.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319043332_dbsetcreated.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319043332_dbsetcreated.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319043332_dbsetcreated.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Migrations\\20260319043332_dbsetcreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:33:32.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\appsettings.json",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\appsettings.json",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\appsettings.json",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T04:19:02.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CodeFirstEFinAsp.netcoredemo",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-19T04:18:57.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Student.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:15:28.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Course.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:15:13.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "CodeFirstEFinAsp.netcoredemo\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 54\\CodeFirstEFinAsp.netcoredemo\\CodeFirstEFinAsp.netcoredemo\\Models\\Author.cs",
+              "RelativeToolTip": "CodeFirstEFinAsp.netcoredemo\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:15:02.404Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+2026-03-23T08:33:53.605Z INFO Is remote: false
+2026-03-23T08:33:53.611Z INFO Starting Local. Installation path: undefined
+2026-03-23T08:33:53.616Z INFO [MainProvider] Creating new MainProvider instance...
+2026-03-23T08:33:53.625Z INFO [TabsManager] Code view listener set up at initialization
+2026-03-23T08:33:53.629Z INFO Installation path exists: c:\Users\pari9\Desktop\Capgemini\Day 53\JQueryCodes
+2026-03-23T08:33:53.631Z INFO Initializing database with URL: file:C:\Users\pari9\AppData\Local\Temp\pythagora-temp\pythagora.db
+2026-03-23T08:33:53.641Z INFO New database detected, running full prisma setup...
+2026-03-23T08:33:53.656Z INFO [c:\Users\pari9\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19] Project root:
+2026-03-23T08:33:53.658Z INFO [c:\Users\pari9\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\prisma\schema.prisma] Schema path:
+2026-03-23T08:33:53.660Z INFO [file:C:\Users\pari9\AppData\Local\Temp\pythagora-temp\pythagora.db] Database URL:
+2026-03-23T08:33:53.663Z INFO [true] Schema exists:
+2026-03-23T08:33:53.665Z INFO Running prisma generate first...
+2026-03-23T08:35:12.101Z INFO [Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (6.19.1) to .\src\generated\prisma in 552ms
+
+] Prisma generate result:
+2026-03-23T08:35:12.102Z INFO Running prisma db push to sync schema...
+2026-03-23T08:35:18.188Z INFO [Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:C:\Users\pari9\AppData\Local\Temp\pythagora-temp\pythagora.db"
+
+SQLite database pythagora.db created at file:C:\Users\pari9\AppData\Local\Temp\pythagora-temp\pythagora.db
+
+Your database is now in sync with your Prisma schema. Done in 203ms
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (6.19.1) to .\src\generated\prisma in 441ms
+
+] Prisma db push result:
+2026-03-23T08:35:18.569Z INFO Database initialized successfully
+2026-03-23T08:35:18.571Z INFO [Migration] Checking for database migration...
+2026-03-23T08:35:18.787Z INFO [TabsManager] First file opened, triggering split view
+2026-03-23T08:35:18.788Z INFO [MainProvider] First file opened, creating split view
+2026-03-23T08:35:19.153Z INFO [Migration] No migration needed
+2026-03-23T08:49:59.949Z INFO [TabsManager] First file opened, triggering split view
+2026-03-23T08:49:59.952Z INFO [MainProvider] First file opened, creating split view
+2026-03-23T08:51:06.792Z INFO [TabsManager] First file opened, triggering split view
+2026-03-23T08:51:06.793Z INFO [MainProvider] First file opened, creating split view
+2026-03-23T08:51:08.667Z INFO [TabsManager] First file opened, triggering split view
+2026-03-23T08:51:08.668Z INFO [MainProvider] First file opened, creating split view
+2026-03-23T09:30:01.720Z INFO Closing entire Pythagora extension...
+2026-03-23T09:30:01.814Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new aI (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:147949)
+    at r._remoteCall (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:154001)
+    at Proxy.i.<computed>.s.charCodeAt.i.<computed> (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:150796)
+    at Zm._doExecuteCommand (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:48120)
+    at Zm.executeCommand (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:47567)
+    at Object.executeCommand (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:608:129144)
+    at closeEntirePythagoraExtension (c:\Users\pari9\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:542:31)
+    at Object.deactivate (c:\Users\pari9\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:409:15)
+    at ck._deactivate (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:14479)
+    at file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:12006
+    at Array.map (<anonymous>)
+    at ck._deactivateAll (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:11994)
+    at ck.terminate (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:12345)
+    at r.terminate (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:500:1072)
+    at Fs (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:800:11700)
+    at MessagePortMain.<anonymous> (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:800:8122)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+    at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+Extra context: {
+  "message": "Canceled"
+}

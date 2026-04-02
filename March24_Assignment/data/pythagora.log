@@ -1,0 +1,44 @@
+2026-03-24T04:09:11.964Z INFO Is remote: false
+2026-03-24T04:09:11.965Z INFO Starting Local. Installation path: undefined
+2026-03-24T04:09:11.966Z INFO [MainProvider] Creating new MainProvider instance...
+2026-03-24T04:09:11.967Z INFO [TabsManager] Code view listener set up at initialization
+2026-03-24T04:09:11.969Z INFO Installation path exists: c:\Users\pari9\Desktop\Capgemini\Day 54\jqueydemos2
+2026-03-24T04:09:11.969Z INFO Initializing database with URL: file:C:\Users\pari9\AppData\Local\Temp\pythagora-temp\pythagora.db
+2026-03-24T04:09:11.973Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-03-24T04:09:11.975Z INFO Database initialized successfully
+2026-03-24T04:09:11.976Z INFO [Migration] Checking for database migration...
+2026-03-24T04:09:12.092Z INFO [Migration] No migration needed
+2026-03-24T04:09:41.562Z INFO [TabsManager] First file opened, triggering split view
+2026-03-24T04:09:41.564Z INFO [MainProvider] First file opened, creating split view
+2026-03-24T04:35:40.932Z INFO [TabsManager] First file opened, triggering split view
+2026-03-24T04:35:40.935Z INFO [MainProvider] First file opened, creating split view
+2026-03-24T04:35:50.076Z INFO [TabsManager] First file opened, triggering split view
+2026-03-24T04:35:50.077Z INFO [MainProvider] First file opened, creating split view
+2026-03-24T04:35:53.908Z INFO [TabsManager] First file opened, triggering split view
+2026-03-24T04:35:53.909Z INFO [MainProvider] First file opened, creating split view
+2026-03-24T05:07:48.569Z INFO Closing entire Pythagora extension...
+2026-03-24T05:07:48.675Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new bI (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:148227)
+    at r._remoteCall (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:154279)
+    at Proxy.i.<computed>.s.charCodeAt.i.<computed> (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:151074)
+    at dg._doExecuteCommand (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:48120)
+    at dg.executeCommand (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:47567)
+    at Object.executeCommand (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:618:135323)
+    at closeEntirePythagoraExtension (c:\Users\pari9\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:542:31)
+    at Object.deactivate (c:\Users\pari9\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:409:15)
+    at hk._deactivate (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:14479)
+    at file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:12006
+    at Array.map (<anonymous>)
+    at hk._deactivateAll (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:11994)
+    at hk.terminate (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:12345)
+    at r.terminate (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:500:1072)
+    at Us (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:810:11700)
+    at MessagePortMain.<anonymous> (file:///c:/Users/pari9/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:810:8122)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+    at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+Extra context: {
+  "message": "Canceled"
+}

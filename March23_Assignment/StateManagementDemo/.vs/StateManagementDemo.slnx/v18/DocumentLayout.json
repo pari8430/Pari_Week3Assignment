@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\views\\home\\index4.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\views\\home\\index4.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\views\\home\\index3.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\views\\home\\index3.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\views\\home\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\views\\home\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\views\\account\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\views\\account\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 53\\statemanagementdemo\\statemanagementdemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C5DD6F5-3F59-4033-AE57-2E853C3E458F}|StateManagementDemo\\StateManagementDemo.csproj|solutionrelative:statemanagementdemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index4.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Home\\Index4.cshtml",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Views\\Home\\Index4.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Home\\Index4.cshtml",
+              "RelativeToolTip": "StateManagementDemo\\Views\\Home\\Index4.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T06:27:55.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index3.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Home\\Index3.cshtml",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Views\\Home\\Index3.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Home\\Index3.cshtml",
+              "RelativeToolTip": "StateManagementDemo\\Views\\Home\\Index3.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T05:45:06.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index2.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Home\\Index2.cshtml",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Views\\Home\\Index2.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Home\\Index2.cshtml",
+              "RelativeToolTip": "StateManagementDemo\\Views\\Home\\Index2.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T05:43:29.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "StateManagementDemo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwDEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T04:23:02.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "StateManagementDemo\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwCQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T04:36:07.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Program.cs",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Program.cs",
+              "RelativeToolTip": "StateManagementDemo\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwB8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T04:58:43.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Account\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Views\\Account\\Welcome.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Account\\Welcome.cshtml",
+              "RelativeToolTip": "StateManagementDemo\\Views\\Account\\Welcome.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T04:53:13.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "StateManagementDemo\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T04:44:11.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "StateManagementDemo\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T04:35:19.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "StateManagementDemo\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 53\\StateManagementDemo\\StateManagementDemo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "StateManagementDemo\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T04:23:10.72Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

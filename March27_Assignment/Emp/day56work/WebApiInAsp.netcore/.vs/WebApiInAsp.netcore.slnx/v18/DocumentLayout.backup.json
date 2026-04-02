@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\iemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\iemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\models\\empcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\models\\empcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\models\\employeebasicdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\models\\employeebasicdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\models\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\models\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\migrations\\20260330093729_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\migrations\\20260330093729_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\views\\employeeui\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\views\\employeeui\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\controllers\\employeeuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\controllers\\employeeuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\views\\home\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\views\\home\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 57\\emp\\day56work\\webapiinasp.netcore\\webapiinasp.netcore\\models\\employeeupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41F08BBF-3D08-74AA-04EE-EFA899991760}|WebApiInAsp.netcore\\WebApiInAsp.netcore.csproj|solutionrelative:webapiinasp.netcore\\models\\employeeupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpContext.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\EmpContext.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Models\\EmpContext.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\EmpContext.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Models\\EmpContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T04:22:42.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterUser.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\RegisterUser.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Models\\RegisterUser.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\RegisterUser.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Models\\RegisterUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:03:28.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\EmployeeService.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:22:34.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmpController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Controllers\\EmpController.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Controllers\\EmpController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Controllers\\EmpController.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Controllers\\EmpController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwDIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:01:10.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeBasicDto.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\EmployeeBasicDto.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Models\\EmployeeBasicDto.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\EmployeeBasicDto.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Models\\EmployeeBasicDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T04:20:45.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\IEmployee.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\IEmployee.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\IEmployee.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\IEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:19:13.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Program.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Program.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T08:41:11.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\Employee.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:34:02.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260330093729_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Migrations\\20260330093729_InitialCreate.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Migrations\\20260330093729_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Migrations\\20260330093729_InitialCreate.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Migrations\\20260330093729_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:40:31.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\appsettings.json",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\appsettings.json",
+              "RelativeToolTip": "WebApiInAsp.netcore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-26T10:28:07.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAIBJwDIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-26T06:02:32.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Views\\EmployeeUI\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Views\\EmployeeUI\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Views\\EmployeeUI\\Index.cshtml",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Views\\EmployeeUI\\Index.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAIBJwGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T05:32:21.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeUIController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Controllers\\EmployeeUIController.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Controllers\\EmployeeUIController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Controllers\\EmployeeUIController.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Controllers\\EmployeeUIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T05:22:25.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index2.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Views\\Home\\Index2.cshtml",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Views\\Home\\Index2.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Views\\Home\\Index2.cshtml",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Views\\Home\\Index2.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-26T06:05:13.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T06:03:35.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeeUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\EmployeeUpdateDto.cs",
+              "RelativeDocumentMoniker": "WebApiInAsp.netcore\\Models\\EmployeeUpdateDto.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 57\\Emp\\day56work\\WebApiInAsp.netcore\\WebApiInAsp.netcore\\Models\\EmployeeUpdateDto.cs",
+              "RelativeToolTip": "WebApiInAsp.netcore\\Models\\EmployeeUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T05:47:47.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
